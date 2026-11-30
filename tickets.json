@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-22T00:24:53Z",
+  "updated": "2026-11-30T15:41:34Z",
   "events": [
     {
       "season": 2026,
@@ -331,9 +331,10 @@
         {"ticket": "Grandstand K Gold", "type": "grandstand", "amount": 1935, "currency": "EUR", "days": "3-day"},
         {"ticket": "Grandstand B Gold", "type": "grandstand", "amount": 2115, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "Monaco's first Sprint weekend. Hospitality packages are coming soon.",
+      "note": "Monaco's first Sprint weekend. Hospitality packages are coming soon. The Pack Week-end (Sat–Sun) and Pack Grand Prix (Fri–Sun) are sold out, but individual tickets are still available.",
       "sources": [
-        "https://acm.mc/en/ticket-sales-are-now-open/"
+        "https://acm.mc/en/ticket-sales-are-now-open/",
+        "https://monaco-grandprix.com/en/edition/formula-1-grand-prix-de-monaco-2027/"
       ]
     },
     {
