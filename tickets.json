@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-11-30T15:41:34Z",
+  "updated": "2026-12-01T07:00:00Z",
   "events": [
     {
       "season": 2026,
@@ -295,12 +295,13 @@
       "soldOut": false,
       "priceFrom": null,
       "windows": [
-        {"kind": "waitlist", "title": "Sign up for the general-sale date", "start": null, "end": null}
+        {"kind": "generalSale", "title": "General sale", "start": "2026-12-01", "end": null}
       ],
-      "note": "The presale has run, but the public sale planned for 24 September was postponed and no new date is set. Sprint weekend.",
+      "note": "The public sale opens 1 December at noon, after the renewal and presale periods. For 2027 the event runs over four days (Thursday to Sunday), and all tickets include access to all four days. Sprint weekend.",
       "sources": [
         "https://www.grandprix.com/news/canadian-grand-prix-postpones-2027-public-ticket-sale.html",
-        "https://gpcanada.ca/en/event/frequently-asked-questions/"
+        "https://gpcanada.ca/en/event/frequently-asked-questions/",
+        "https://gpcanada.ca/en/"
       ]
     },
     {
