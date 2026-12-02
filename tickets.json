@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-01T07:00:00Z",
+  "updated": "2026-12-02T04:38:15Z",
   "events": [
     {
       "season": 2026,
@@ -750,7 +750,8 @@
       "note": "Sprint weekend. Half-price (meia-entrada) tickets available for eligible fans.",
       "sources": [
         "https://tmc.com.br/esporte/ingressos-gp-sao-paulo/",
-        "https://exame.com/esporte/gp-de-sao-paulo-2027-quanto-custam-os-ingressos-da-formula-1-no-brasil/"
+        "https://exame.com/esporte/gp-de-sao-paulo-2027-quanto-custam-os-ingressos-da-formula-1-no-brasil/",
+        "https://ticketing.formula1.com/brazil/"
       ]
     },
     {
