@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-02T04:38:15Z",
+  "updated": "2026-12-03T05:11:51Z",
   "events": [
     {
       "season": 2026,
@@ -262,7 +262,8 @@
       "soldOut": false,
       "priceFrom": {"amount": 685, "currency": "USD"},
       "windows": [
-        {"kind": "generalSale", "title": "Grandstands, hospitality & Paddock Club", "start": "2026-09-24", "end": null}
+        {"kind": "generalSale", "title": "Grandstands, hospitality & Paddock Club", "start": "2026-09-24", "end": null},
+        {"kind": "presale", "title": "Amex presale: 1-day grandstand tickets", "start": null, "end": null}
       ],
       "pricesAsOf": "2026-11-10",
       "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet.",
@@ -279,7 +280,8 @@
       ],
       "note": "Campus Passes aren't on sale yet. Every previous edition has sold out.",
       "sources": [
-        "https://f1miamigp.com/news/press-release/tickets-on-sale-2027/"
+        "https://f1miamigp.com/news/press-release/tickets-on-sale-2027/",
+        "https://f1miamigp.com/"
       ]
     },
     {
