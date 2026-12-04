@@ -45,7 +45,7 @@
     "total": 2
   },
   "2027-azerbaijan": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-04",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
@@ -75,10 +75,10 @@
     "total": 2
   },
   "2027-canada": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-04",
     "ok": 2,
     "problems": {},
-    "speed": "hourly",
+    "speed": "6-hourly",
     "total": 2
   },
   "2027-china": {
@@ -176,7 +176,7 @@
     "total": 3
   },
   "2027-singapore": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-04",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
