@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-07T09:10:15Z",
+  "updated": "2026-12-07T09:23:38Z",
   "events": [
     {
       "season": 2026,
@@ -114,8 +114,7 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-09-20", "end": null},
         {"kind": "earlyBird", "title": "Early bird — up to 20% off 3-day grandstands", "start": "2026-09-20", "end": "2026-10-18"},
-        {"kind": "earlyBird", "title": "Early bird — 15% off 3-day grandstands", "start": null, "end": null},
-        {"kind": "waitlist", "title": "General Admission waitlist", "start": null, "end": null}
+        {"kind": "earlyBird", "title": "Early bird — 15% off 3-day grandstands", "start": null, "end": null}
       ],
       "pricesAsOf": "2026-11-10",
       "pricesNote": "Full prices, before the 15% early-bird discount on 3-day grandstand tickets.",
@@ -126,7 +125,7 @@
         {"ticket": "Turn 1 Grandstand", "type": "grandstand", "amount": 140, "currency": "BHD", "days": "3-day"},
         {"ticket": "Main Grandstand", "type": "grandstand", "amount": 195, "currency": "BHD", "days": "3-day"}
       ],
-      "note": "Season opener and Bahrain's first Sprint weekend. General Admission is waitlist-only for now.",
+      "note": "Season opener and Bahrain's first Sprint weekend. General Admission isn't on sale yet.",
       "sources": [
         "https://www.bahraingp.com/blog/events/f1-2027/",
         "https://www.bahraingp.com/blog/news/bic-launches-ticket-sales-for-formula-1-gulf-air-bahrain-grand-prix-2027/",
@@ -183,7 +182,7 @@
         {"kind": "generalSale", "title": "General sale (Ticketmaster)", "start": "2026-10-06", "end": null}
       ],
       "pricesAsOf": "2026-10-06",
-      "pricesNote": "Official 'from' prices; dynamic pricing applies. Single-day Park Passes start from A$45.",
+      "pricesNote": "Official 'from' prices; dynamic pricing applies. Single-day Park Passes were announced from A$45.",
       "prices": [
         {"ticket": "Park Pass", "type": "generalAdmission", "amount": 425, "currency": "AUD", "days": "4-day"},
         {"ticket": "Waite Grandstand", "type": "grandstand", "amount": 620, "currency": "AUD", "days": "4-day"},
@@ -193,7 +192,7 @@
         {"ticket": "Piastri Grandstand", "type": "grandstand", "amount": 1140, "currency": "AUD", "days": "4-day"},
         {"ticket": "Hospitality", "type": "hospitality", "amount": 2450, "currency": "AUD", "days": "3-day"}
       ],
-      "note": "Melbourne's first Sprint weekend. Gates open Thursday 1 April. 'From' price is a single-day Park Pass.",
+      "note": "Melbourne's first Sprint weekend. Gates open Thursday 1 April. 4-day Park Passes and grandstands are reported as 'Allocation Exhausted'; single-day passes and hospitality remain.",
       "sources": [
         "https://autoaction.com.au/2026/09/16/australian-grand-prix-2027-f1-sprint-ticket-sale-dates",
         "https://www.grandprix.com.au/en/tickets/faqs"
@@ -214,10 +213,11 @@
       "windows": [
         {"kind": "presale", "title": "Campsite tickets", "start": "2026-11-13", "end": null},
         {"kind": "generalSale", "title": "General sale (MobilityStation, 11:00 JST)", "start": "2026-11-15", "end": null},
-        {"kind": "generalSale", "title": "West Area tickets on Asoview!", "start": "2026-11-16", "end": null}
+        {"kind": "generalSale", "title": "West Area tickets on Asoview!", "start": "2026-11-16", "end": null},
+        {"kind": "generalSale", "title": "Thursday & Friday tickets (11:00 JST)", "start": "2026-12-20", "end": null}
       ],
-      "pricesAsOf": "2026-11-10",
-      "pricesNote": "Official fixed prices, about 20% above 2026. On sale 15 Nov at 11:00 JST.",
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Official prices, about 20% above 2026; some seats are 'from' prices.",
       "prices": [
         {"ticket": "West Area Ticket", "type": "generalAdmission", "amount": 22000, "currency": "JPY", "days": "Fri–Sun"},
         {"ticket": "S Seat (Family Seat)", "type": "grandstand", "amount": 72000, "currency": "JPY", "days": "Fri–Sun"},
@@ -268,7 +268,7 @@
         {"kind": "generalSale", "title": "Grandstands, hospitality & Paddock Club", "start": "2026-09-24", "end": null},
         {"kind": "presale", "title": "Amex presale: 1-day grandstand tickets", "start": null, "end": null}
       ],
-      "pricesAsOf": "2026-11-10",
+      "pricesAsOf": "2026-12-07",
       "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet.",
       "prices": [
         {"ticket": "Team Grandstands", "type": "grandstand", "amount": 685, "currency": "USD", "days": "3-day"},
@@ -279,12 +279,14 @@
         {"ticket": "Turn 1 North Grandstand", "type": "grandstand", "amount": 945, "currency": "USD", "days": "3-day"},
         {"ticket": "Start/Finish Grandstand", "type": "grandstand", "amount": 1125, "currency": "USD", "days": "3-day"},
         {"ticket": "MSC Yacht Club", "type": "hospitality", "amount": 4250, "currency": "USD", "days": "3-day"},
-        {"ticket": "72 Club (Paddock Club)", "type": "paddockClub", "amount": 8000, "currency": "USD", "days": "3-day"}
+        {"ticket": "72 Club", "type": "hospitality", "amount": 8000, "currency": "USD", "days": "3-day"},
+        {"ticket": "Paddock Club (Casa Tua Trackside Club)", "type": "paddockClub", "amount": 16500, "currency": "USD", "days": "3-day"}
       ],
       "note": "Campus Passes aren't on sale yet. Every previous edition has sold out.",
       "sources": [
         "https://f1miamigp.com/news/press-release/tickets-on-sale-2027/",
-        "https://f1miamigp.com/"
+        "https://f1miamigp.com/",
+        "https://f1miamigp.com/tickets/paddock-club"
       ]
     },
     {
@@ -302,11 +304,20 @@
       "windows": [
         {"kind": "generalSale", "title": "General sale", "start": "2026-12-01", "end": null}
       ],
-      "note": "The public sale opens 1 December at noon, after the renewal and presale periods. For 2027 the event runs over four days (Thursday to Sunday), and all tickets include access to all four days. Sprint weekend.",
+      "note": "For 2027 the event runs over four days (Thursday to Sunday), and every ticket covers all four. Sprint weekend.",
       "sources": [
-        "https://www.grandprix.com/news/canadian-grand-prix-postpones-2027-public-ticket-sale.html",
+        "https://2027.gpcanada.ca/en/vitrine/2027/",
         "https://gpcanada.ca/en/event/frequently-asked-questions/",
         "https://gpcanada.ca/en/"
+      ],
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Official prices incl. taxes. All tickets cover all four days.",
+      "prices": [
+        {"ticket": "General Admission", "type": "generalAdmission", "amount": 586, "currency": "CAD", "days": "4-day"},
+        {"ticket": "Grandstand 47", "type": "grandstand", "amount": 730, "currency": "CAD", "days": "4-day"},
+        {"ticket": "Grandstand 1", "type": "grandstand", "amount": 1667, "currency": "CAD", "days": "4-day"},
+        {"ticket": "Platine Grandstand", "type": "grandstand", "amount": 2041, "currency": "CAD", "days": "4-day"},
+        {"ticket": "Club Cosmos", "type": "hospitality", "amount": 5519, "currency": "CAD", "days": "4-day"}
       ]
     },
     {
@@ -337,10 +348,11 @@
         {"ticket": "Grandstand K Gold", "type": "grandstand", "amount": 1935, "currency": "EUR", "days": "3-day"},
         {"ticket": "Grandstand B Gold", "type": "grandstand", "amount": 2115, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "Monaco's first Sprint weekend. Hospitality packages are coming soon. The Pack Week-end (Sat–Sun) and Pack Grand Prix (Fri–Sun) are sold out, but individual tickets are still available.",
+      "note": "Monaco's first Sprint weekend. The Pack Week-end (Sat–Sun) and Pack Grand Prix (Fri–Sun) are sold out, but individual tickets are still available. Hospitality (Loges VIP, Le Belvédère) is available on request.",
       "sources": [
         "https://acm.mc/en/ticket-sales-are-now-open/",
-        "https://monaco-grandprix.com/en/edition/formula-1-grand-prix-de-monaco-2027/"
+        "https://monaco-grandprix.com/en/edition/formula-1-grand-prix-de-monaco-2027/",
+        "https://monaco-grandprix.com/en/edition/formula-1-grand-prix-de-monaco-2027/hospitalities/"
       ]
     },
     {
@@ -356,10 +368,11 @@
       "soldOut": false,
       "priceFrom": null,
       "windows": [
-        {"kind": "generalSale", "title": "Phase 1 sale", "start": "2026-09-21", "end": null}
+        {"kind": "generalSale", "title": "Phase 1 sale", "start": "2026-09-21", "end": "2026-09-22", "soldOut": true},
+        {"kind": "generalSale", "title": "Phase 2 sale", "start": "2026-12-10", "end": null}
       ],
       "pricesAsOf": "2026-09-21",
-      "pricesNote": "Phase 1 prices — later sale phases cost more. Most grandstands sold out on day one.",
+      "pricesNote": "Phase 1 prices (sold out in under 48 hours). Phase 2 opens 10 Dec; its prices aren't published yet, and later phases cost more.",
       "prices": [
         {"ticket": "General Admission", "type": "generalAdmission", "amount": 300, "currency": "EUR", "days": "3-day"},
         {"ticket": "South Area Grandstand", "type": "grandstand", "amount": 400, "currency": "EUR", "days": "3-day"},
@@ -373,7 +386,8 @@
       "note": "The Grand Prix returns to Portugal for the first time since 2021. Prices rise across four sale phases.",
       "sources": [
         "https://portugalf1gp.com/en",
-        "https://observador.pt/2026/09/17/primeiros-bilhetes-para-o-regresso-da-formula-1-a-portugal-vao-custar-entre-300-e-700-euros/"
+        "https://observador.pt/2026/09/17/primeiros-bilhetes-para-o-regresso-da-formula-1-a-portugal-vao-custar-entre-300-e-700-euros/",
+        "https://www.barlavento.pt/formula-1-portimao-2027-bilhetes-segunda-fase/"
       ]
     },
     {
@@ -387,13 +401,13 @@
       "raceEnd": "2027-07-04",
       "ticketURL": "https://www.silverstone.co.uk/events/formula-1-british-grand-prix",
       "soldOut": false,
-      "priceFrom": {"amount": 419, "currency": "GBP"},
+      "priceFrom": null,
       "windows": [
         {"kind": "presale", "title": "Silverstone Racing Club & partner presales", "start": "2026-09-16", "end": "2026-09-23"},
         {"kind": "generalSale", "title": "General sale", "start": "2026-09-24", "end": null}
       ],
       "pricesAsOf": "2026-09-24",
-      "pricesNote": "Launch prices. Dynamic pricing has pushed them up since (GA now from £419). Fees not included.",
+      "pricesNote": "Launch prices. Dynamic pricing has pushed prices up since. Fees not included.",
       "prices": [
         {"ticket": "General Admission", "type": "generalAdmission", "amount": 289, "currency": "GBP", "days": "3-day"},
         {"ticket": "GA Plus", "type": "generalAdmission", "amount": 399, "currency": "GBP", "days": "3-day"},
@@ -405,7 +419,7 @@
         {"ticket": "Club Silverstone", "type": "hospitality", "amount": 809, "currency": "GBP", "days": "3-day"},
         {"ticket": "T1 VIP Enclosure", "type": "hospitality", "amount": 1359, "currency": "GBP", "days": "3-day"}
       ],
-      "note": "Dynamic pricing — prices rise as tickets sell. Sprint weekend; gates open Thursday 1 July.",
+      "note": "Dynamic pricing: prices rise as tickets sell. The George Russell Grandstand is sold out. Sprint weekend; gates open Thursday 1 July.",
       "sources": [
         "https://www.silverstone.co.uk/events/formula-1-british-grand-prix",
         "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-do-2027-british-grand-prix-tickets-go-on-sale/"
@@ -426,18 +440,18 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-06-29", "end": null}
       ],
-      "pricesAsOf": "2026-11-01",
-      "pricesNote": "Promoter prices incl. tax. Start-Ziel and all Red Bull grandstands have sold out.",
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Promoter prices incl. tax. Start-Ziel, Steiermark and all Red Bull grandstands have sold out.",
       "prices": [
         {"ticket": "General Admission", "type": "generalAdmission", "amount": 170, "currency": "EUR", "days": "3-day"},
         {"ticket": "Red Bull", "type": "grandstand", "amount": 290, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "T10", "type": "grandstand", "amount": 435, "currency": "EUR", "days": "3-day"},
         {"ticket": "T3", "type": "grandstand", "amount": 570, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Steiermark", "type": "grandstand", "amount": 730, "currency": "EUR", "days": "3-day"},
+        {"ticket": "Steiermark", "type": "grandstand", "amount": 730, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Red Bull A", "type": "grandstand", "amount": 730, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Start-Ziel", "type": "grandstand", "amount": 750, "currency": "EUR", "days": "3-day", "soldOut": true}
       ],
-      "note": "Start-Ziel and the Red Bull grandstands are reported sold out. Some categories aren't on sale yet.",
+      "note": "Start-Ziel, Steiermark and the Red Bull grandstands are sold out. General Admission, T3 and T10 are still available.",
       "sources": [
         "https://www.redbullring.com/en/news/formula-1-groser-preis-von-osterreich-get-your-ticket-now/"
       ]
@@ -457,21 +471,22 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": null, "end": null}
       ],
-      "pricesAsOf": "2026-11-10",
-      "pricesNote": "Official ticket office prices, sold in tiers that step up as they sell. €15 admin fee per order.",
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Official ticket office prices, sold in tiers that step up as they sell. €20 admin fee per order.",
       "prices": [
         {"ticket": "Bronze", "type": "generalAdmission", "amount": 215, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Bronze Bruxelles", "type": "generalAdmission", "amount": 310, "currency": "EUR", "days": "3-day"},
+        {"ticket": "Bronze Bruxelles", "type": "generalAdmission", "amount": 325, "currency": "EUR", "days": "3-day"},
         {"ticket": "Combes", "type": "grandstand", "amount": 395, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Silver 1 Francorchamps", "type": "grandstand", "amount": 520, "currency": "EUR", "days": "3-day"},
         {"ticket": "Fanzone Grandstand", "type": "grandstand", "amount": 535, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Gold 1 Pit", "type": "grandstand", "amount": 895, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Gold 3 Eau-Rouge", "type": "grandstand", "amount": 1100, "currency": "EUR", "days": "3-day", "soldOut": true},
-        {"ticket": "Raidillon", "type": "hospitality", "amount": 2495, "currency": "EUR", "days": "3-day"}
+        {"ticket": "Silver 1 Francorchamps", "type": "grandstand", "amount": 545, "currency": "EUR", "days": "3-day"},
+        {"ticket": "Gold 1 Pit", "type": "grandstand", "amount": 995, "currency": "EUR", "days": "3-day", "soldOut": true},
+        {"ticket": "Moët & Chandon Grandstand (ex Gold 3)", "type": "grandstand", "amount": 1155, "currency": "EUR", "days": "3-day"},
+        {"ticket": "Raidillon", "type": "hospitality", "amount": 2495, "currency": "EUR", "days": "3-day", "soldOut": true}
       ],
       "note": "Spa now hosts in odd-numbered years, alternating with Barcelona.",
       "sources": [
-        "https://www.spagrandprix.com/en"
+        "https://www.spagrandprix.com/en",
+        "https://www.spagrandprix.com/en/ticketing/access-tickets"
       ]
     },
     {
@@ -489,7 +504,7 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-07-27", "end": null}
       ],
-      "pricesAsOf": "2026-11-22",
+      "pricesAsOf": "2026-12-07",
       "pricesNote": "Official ticket shop prices. Several grandstands have already sold out.",
       "prices": [
         {"ticket": "General Admission", "type": "generalAdmission", "amount": 170, "currency": "EUR", "days": "3-day"},
@@ -502,7 +517,7 @@
         {"ticket": "Hungaroring Platinum", "type": "grandstand", "amount": 740, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Fan Lounge", "type": "hospitality", "amount": 1950, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "Many grandstands are already sold out, including Platinum, T1, Grid, Apex and Fan.",
+      "note": "Many grandstands are already sold out, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit and most Grid and Chicane sections.",
       "sources": [
         "https://www.gpticketshop.hu/Formula_1_HungarianGP/Formula_1.html"
       ]
@@ -558,18 +573,21 @@
         {"kind": "presale", "title": "American Express presale", "start": "2026-09-21", "end": "2026-09-28"},
         {"kind": "generalSale", "title": "General sale", "start": "2026-09-29", "end": null}
       ],
-      "pricesAsOf": "2026-11-10",
-      "pricesNote": "First-release prices — each release costs more. General Admission price not published yet.",
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Official prices — each release costs more. Pelouse general admission returned on 24 Nov.",
       "prices": [
+        {"ticket": "Pelouse General Admission", "type": "generalAdmission", "amount": 325, "currency": "EUR", "days": "3-day"},
         {"ticket": "Bronze Grandstand", "type": "grandstand", "amount": 435, "currency": "EUR", "days": "3-day"},
         {"ticket": "Silver Grandstand", "type": "grandstand", "amount": 585, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Monumental 12B", "type": "grandstand", "amount": 585, "currency": "EUR", "days": "3-day"},
+        {"ticket": "Monumental 12B", "type": "grandstand", "amount": 665, "currency": "EUR", "days": "3-day"},
         {"ticket": "Gold Grandstand", "type": "grandstand", "amount": 989, "currency": "EUR", "days": "3-day"},
-        {"ticket": "Recta 1C Gold (Covered)", "type": "grandstand", "amount": 1245, "currency": "EUR", "days": "3-day"}
+        {"ticket": "Recta 1C Gold (Covered)", "type": "grandstand", "amount": 1275, "currency": "EUR", "days": "3-day"}
       ],
       "note": "At Madring. 3-day tickets only — non-refundable and non-transferable. Prices rise in phases.",
       "sources": [
-        "https://www.madring.com/en/press-releases/pre-sale-amex"
+        "https://www.madring.com/en/press-releases/pre-sale-amex",
+        "https://www.madring.com/en/press-releases/madring-changes-new-tickets",
+        "https://www.madring.com/en/tickets"
       ]
     },
     {
@@ -643,13 +661,13 @@
         {"kind": "earlyBird", "title": "Early Bird — up to 15% off", "start": "2026-10-19", "end": "2026-11-10", "soldOut": true},
         {"kind": "generalSale", "title": "Regular sale", "start": "2026-11-11", "end": null}
       ],
-      "pricesAsOf": "2026-12-05",
+      "pricesAsOf": "2026-12-07",
       "pricesNote": "Official adult prices incl. GST. Paddock Club is sold out.",
       "prices": [
         {"ticket": "Zone 4 Walkabout", "type": "generalAdmission", "amount": 598, "currency": "SGD", "days": "3-day"},
         {"ticket": "Stamford Grandstand", "type": "grandstand", "amount": 638, "currency": "SGD", "days": "3-day", "soldOut": true},
         {"ticket": "Padang Grandstand", "type": "grandstand", "amount": 768, "currency": "SGD", "days": "3-day", "soldOut": true},
-        {"ticket": "Republic Grandstand", "type": "grandstand", "amount": 1038, "currency": "SGD", "days": "3-day"},
+        {"ticket": "Republic Grandstand", "type": "grandstand", "amount": 1038, "currency": "SGD", "days": "3-day", "soldOut": true},
         {"ticket": "Bayfront Grandstand", "type": "grandstand", "amount": 1488, "currency": "SGD", "days": "3-day"},
         {"ticket": "Marina Bay Grandstand", "type": "grandstand", "amount": 1798, "currency": "SGD", "days": "3-day", "soldOut": true},
         {"ticket": "Turn 1 Grandstand", "type": "grandstand", "amount": 1798, "currency": "SGD", "days": "3-day", "soldOut": true},
@@ -657,7 +675,7 @@
         {"ticket": "Super Pit Grandstand", "type": "grandstand", "amount": 2608, "currency": "SGD", "days": "3-day"},
         {"ticket": "Lounge Plus", "type": "hospitality", "amount": 6527, "currency": "SGD", "days": "3-day"}
       ],
-      "note": "Raffles grandstand, Paddock Club and Sky Suite are sold out. Pit, Turn 1, Turn 2, Marina Bay, Pit Exit, Connaught, Padang and Stamford grandstands are currently sold out ('Notify Me' if seats return). 'From' price is a Zone 4 Walkabout 3-day pass.",
+      "note": "Paddock Club, Sky Suite and Raffles grandstand are sold out. Pit, Turn 1, Turn 2, Marina Bay, Pit Exit, Republic, Connaught, Padang and Stamford grandstands are currently sold out ('Notify Me' if seats return). 'From' price is a Zone 4 Walkabout 3-day pass.",
       "sources": [
         "https://singaporegp.sg/en/tickets/"
       ]
@@ -700,23 +718,23 @@
       "raceEnd": "2027-10-31",
       "ticketURL": "https://www.mexicogp.mx/boletos-generales/",
       "soldOut": false,
-      "priceFrom": {"amount": 5580, "currency": "MXN"},
+      "priceFrom": {"amount": 9920, "currency": "MXN"},
       "windows": [
         {"kind": "presale", "title": "Renewal presale", "start": "2026-11-05", "end": "2026-11-06"},
         {"kind": "presale", "title": "Banamex / Banorte presale", "start": "2026-11-09", "end": "2026-11-10"},
         {"kind": "generalSale", "title": "General sale (Ticketmaster)", "start": "2026-11-11", "end": null}
       ],
-      "pricesAsOf": "2026-11-03",
-      "pricesNote": "Official price table incl. Ticketmaster fees. Weekend passes only.",
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Official price table incl. Ticketmaster fees. Weekend passes only. Several grandstands are unavailable in the current sale phase.",
       "prices": [
-        {"ticket": "Grada 2A (Zona Naranja)", "type": "grandstand", "amount": 5580, "currency": "MXN", "days": "3-day"},
+        {"ticket": "Grada 2A (Zona Naranja)", "type": "grandstand", "amount": 5580, "currency": "MXN", "days": "3-day", "soldOut": true},
         {"ticket": "Grada 6A (Zona Azul)", "type": "grandstand", "amount": 9920, "currency": "MXN", "days": "3-day"},
-        {"ticket": "Grada 14 (Foro Sol Sur)", "type": "grandstand", "amount": 14500, "currency": "MXN", "days": "3-day"},
-        {"ticket": "Grada 15 (Foro Sol Norte)", "type": "grandstand", "amount": 14500, "currency": "MXN", "days": "3-day"},
+        {"ticket": "Grada 14 (Foro Sol Sur)", "type": "grandstand", "amount": 14500, "currency": "MXN", "days": "3-day", "soldOut": true},
+        {"ticket": "Grada 15 (Foro Sol Norte)", "type": "grandstand", "amount": 14500, "currency": "MXN", "days": "3-day", "soldOut": true},
         {"ticket": "Grada 5 (Zona Azul)", "type": "grandstand", "amount": 19000, "currency": "MXN", "days": "3-day"},
-        {"ticket": "Grada 11 (Zona Amarilla)", "type": "grandstand", "amount": 21715, "currency": "MXN", "days": "3-day"},
+        {"ticket": "Grada 11 (Zona Amarilla)", "type": "grandstand", "amount": 21715, "currency": "MXN", "days": "3-day", "soldOut": true},
         {"ticket": "Grada 1 (Zona Verde)", "type": "grandstand", "amount": 34500, "currency": "MXN", "days": "3-day"},
-        {"ticket": "Box Oro Norte", "type": "hospitality", "amount": 50485, "currency": "MXN", "days": "3-day"}
+        {"ticket": "Box Oro Norte", "type": "hospitality", "amount": 50485, "currency": "MXN", "days": "3-day", "soldOut": true}
       ],
       "note": "3-day tickets only; prices include service fees.",
       "sources": [
@@ -753,11 +771,12 @@
         {"ticket": "Orange Tree Club", "type": "hospitality", "amount": 9100, "currency": "BRL", "days": "3-day"},
         {"ticket": "Grand Prix Club", "type": "hospitality", "amount": 22600, "currency": "BRL", "days": "3-day"}
       ],
-      "note": "Sprint weekend. Half-price (meia-entrada) tickets available for eligible fans.",
+      "note": "Sprint weekend. Grandstands were reported sold out within an hour of general sale; Fanzone passes remained. The Porto Bank grandstand is sold separately (date not announced), and any leftover tickets go on sale at the Interlagos box office in race week.",
       "sources": [
         "https://tmc.com.br/esporte/ingressos-gp-sao-paulo/",
         "https://exame.com/esporte/gp-de-sao-paulo-2027-quanto-custam-os-ingressos-da-formula-1-no-brasil/",
-        "https://ticketing.formula1.com/brazil/"
+        "https://ticketing.formula1.com/brazil/",
+        "https://boletimdopaddock.com.br/gp-de-sao-paulo-2027-ingressos-esgotam-rapidamente-e-torcedores-voltam-a-reclamar-de-problemas-nas-vendas/109285/"
       ]
     },
     {
@@ -991,7 +1010,7 @@
       "picks": [
         {"goal": "budget", "ticket": "Bronze", "type": "generalAdmission", "why": "Roam the whole Ardennes lap — the grassy bank at Pouhon is the best free spot."},
         {"goal": "firstTimer", "ticket": "Gold 1 Pit", "type": "grandstand", "why": "Covered, facing the pits and grid: the start, the podium and braking into La Source."},
-        {"goal": "bestView", "ticket": "Gold 3 Eau-Rouge", "type": "grandstand", "why": "Top of Raidillon, watching cars flat out through Eau Rouge, racing's most famous corner."},
+        {"goal": "bestView", "ticket": "Moët & Chandon Grandstand (ex Gold 3)", "type": "grandstand", "why": "Top of Raidillon, watching cars flat out through Eau Rouge, racing's most famous corner."},
         {"goal": "atmosphere", "ticket": "Fanzone Grandstand", "type": "grandstand", "why": "At the foot of Raidillon, right in the hub of fan activities."},
         {"goal": "family", "ticket": "Combes", "type": "grandstand", "why": "The promoter's family pick: reserved seats, with discounted children's tickets."},
         {"goal": "premium", "ticket": "Champions Club Eau-Rouge", "type": "hospitality", "why": "All-inclusive hospitality looking straight onto Eau Rouge and Raidillon."}
