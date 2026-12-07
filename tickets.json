@@ -222,7 +222,7 @@
         {"ticket": "Grandstand Q2", "type": "grandstand", "amount": 105600, "currency": "JPY", "days": "Fri–Sun"},
         {"ticket": "Grandstand V1", "type": "grandstand", "amount": 112000, "currency": "JPY", "days": "Fri–Sun"},
         {"ticket": "Grandstand V2", "type": "grandstand", "amount": 120000, "currency": "JPY", "days": "Fri–Sun"},
-        {"ticket": "F1 Paddock Club", "type": "paddockClub", "amount": 1200000, "currency": "JPY", "days": "Fri–Sun"}
+        {"ticket": "Paddock Club", "type": "paddockClub", "amount": 1200000, "currency": "JPY", "days": "Fri–Sun"}
       ],
       "note": "Suzuka's first Sprint weekend. Launch day uses a virtual queue for logged-in MobilityStation members. 'From' price is a 3-day West Area adult ticket.",
       "sources": [
@@ -242,7 +242,7 @@
       "soldOut": false,
       "priceFrom": null,
       "windows": [
-        {"kind": "waitlist", "title": "Official F1 ticket store waitlist", "start": null, "end": null}
+        {"kind": "waitlist", "title": "Official ticket store waitlist", "start": null, "end": null}
       ],
       "note": "No on-sale date yet. General sale has typically opened in December.",
       "sources": [
@@ -268,7 +268,7 @@
       "pricesAsOf": "2026-11-10",
       "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet.",
       "prices": [
-        {"ticket": "F1 Team Grandstands", "type": "grandstand", "amount": 685, "currency": "USD", "days": "3-day"},
+        {"ticket": "Team Grandstands", "type": "grandstand", "amount": 685, "currency": "USD", "days": "3-day"},
         {"ticket": "Beach Grandstands", "type": "grandstand", "amount": 695, "currency": "USD", "days": "3-day"},
         {"ticket": "Marina Grandstands", "type": "grandstand", "amount": 730, "currency": "USD", "days": "3-day"},
         {"ticket": "Grandstand Pass", "type": "grandstand", "amount": 845, "currency": "USD", "days": "3-day"},
@@ -367,7 +367,7 @@
         {"ticket": "Grandstand Main – Upper Level", "type": "grandstand", "amount": 700, "currency": "EUR", "days": "3-day"},
         {"ticket": "Champions Club", "type": "hospitality", "amount": 5610, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "F1 returns to Portugal for the first time since 2021. Prices rise across four sale phases.",
+      "note": "The Grand Prix returns to Portugal for the first time since 2021. Prices rise across four sale phases.",
       "sources": [
         "https://portugalf1gp.com/en",
         "https://observador.pt/2026/09/17/primeiros-bilhetes-para-o-regresso-da-formula-1-a-portugal-vao-custar-entre-300-e-700-euros/"
@@ -497,7 +497,7 @@
         {"ticket": "T1", "type": "grandstand", "amount": 500, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Hungaroring", "type": "grandstand", "amount": 650, "currency": "EUR", "days": "3-day"},
         {"ticket": "Hungaroring Platinum", "type": "grandstand", "amount": 740, "currency": "EUR", "days": "3-day", "soldOut": true},
-        {"ticket": "F1 Fan Lounge", "type": "hospitality", "amount": 1950, "currency": "EUR", "days": "3-day"}
+        {"ticket": "Fan Lounge", "type": "hospitality", "amount": 1950, "currency": "EUR", "days": "3-day"}
       ],
       "note": "Many grandstands are already sold out, including Platinum, T1, Grid, Apex and Fan.",
       "sources": [
@@ -826,7 +826,7 @@
         {"goal": "budget", "ticket": "University Grandstand", "type": "grandstand", "why": "There's no general admission here. University is one of the cheapest seats and watches the Turn 4 DRS pass."},
         {"goal": "firstTimer", "ticket": "Main Grandstand", "type": "grandstand", "why": "Covered seats facing the grid, start and podium, right beside the main fan zone and parking."},
         {"goal": "bestView", "ticket": "Turn 1 Grandstand", "type": "grandstand", "why": "Outside the heavy Turn 1 braking zone, Bahrain's main overtaking spot."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "All-inclusive suites above the team garages, with pit lane walks."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "All-inclusive suites above the team garages, with pit lane walks."}
       ],
       "sources": [
         "https://www.bahrain.gp/en/map-of-the-grandstands-24",
@@ -837,10 +837,10 @@
     {
       "circuitId": "saudi-arabia",
       "picks": [
-        {"goal": "budget", "ticket": "General Admission", "type": "generalAdmission", "why": "One of F1's cheapest passes, with fan zones and concerts. Trackside views are low and fenced."},
+        {"goal": "budget", "ticket": "General Admission", "type": "generalAdmission", "why": "One of the season's cheapest passes, with fan zones and concerts. Trackside views are low and fenced."},
         {"goal": "firstTimer", "ticket": "Grandstand Central C", "type": "grandstand", "why": "Covered and cheaper than Main, with cars passing twice — out of Turn 8 and back through Turns 17–18."},
         {"goal": "bestView", "ticket": "Grandstand Main B", "type": "grandstand", "why": "Covered seats at Turns 1–2, the end of the longest DRS zone and Jeddah's prime overtaking spot."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Hospitality above the pits, with pit lane walks and driver appearances."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Hospitality above the pits, with pit lane walks and driver appearances."}
       ],
       "sources": [
         "https://www.saudi.gp/en/map-of-the-grandstands-26",
@@ -851,12 +851,12 @@
     {
       "circuitId": "australia",
       "picks": [
-        {"goal": "budget", "ticket": "Park Pass", "type": "generalAdmission", "why": "Some of F1's best GA: grassy mounds and raised platforms, including at Turns 1–2."},
+        {"goal": "budget", "ticket": "Park Pass", "type": "generalAdmission", "why": "Some of the calendar's best GA: grassy mounds and raised platforms, including at Turns 1–2."},
         {"goal": "firstTimer", "ticket": "Fangio Grandstand", "type": "grandstand", "why": "On the start-finish straight facing the grid, a short walk from the podium."},
         {"goal": "bestView", "ticket": "Jones Grandstand", "type": "grandstand", "why": "Outside Turn 1 at the apex, for the start and most of the race's passing."},
         {"goal": "atmosphere", "ticket": "Park Pass", "type": "generalAdmission", "why": "Roam the entertainment stages, fan activations and the Turn 1 hill all weekend."},
         {"goal": "family", "ticket": "Waite Grandstand", "type": "grandstand", "why": "Next to the Kids Area and food; kids 3–14 get about 20% off grandstand seats."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Top-tier hospitality above the pit lane, with paddock access."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Top-tier hospitality above the pit lane, with paddock access."}
       ],
       "sources": [
         "https://www.grandprix.com.au/en/news/4580462/which-ticket-is-right-for-you",
@@ -871,7 +871,7 @@
         {"goal": "firstTimer", "ticket": "Grandstand B2", "type": "grandstand", "why": "Popular Turn 1 stand for the start and plenty of passing."},
         {"goal": "bestView", "ticket": "Grandstand Q2", "type": "grandstand", "why": "High seats above the final chicane, the last-lap overtaking spot, with a wide panorama."},
         {"goal": "family", "ticket": "S Seat (Family Seat)", "type": "grandstand", "why": "Family-only area with stroller parking, changing rooms and cheap child tickets."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Suites above the Suzuka pits with views of the grid, pit stops and podium."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Suites above the Suzuka pits with views of the grid, pit stops and podium."}
       ],
       "sources": [
         "https://www.suzukacircuit.jp/eng/f1/ticket/index.html",
@@ -882,10 +882,10 @@
     {
       "circuitId": "china",
       "picks": [
-        {"goal": "budget", "ticket": "General Admission Zone J", "type": "generalAdmission", "why": "F1's cheapest ticket, on the grass outside the Turn 14 hairpin where most overtakes happen."},
+        {"goal": "budget", "ticket": "General Admission Zone J", "type": "generalAdmission", "why": "The season's cheapest ticket, on the grass outside the Turn 14 hairpin where most overtakes happen."},
         {"goal": "firstTimer", "ticket": "Grandstand K", "type": "grandstand", "why": "Affordable, partly covered hairpin stand, close to the fan zone."},
         {"goal": "bestView", "ticket": "Grandstand H", "type": "grandstand", "why": "Where the long back straight ends in a heavy stop for Turn 14, with several big screens."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Hospitality above the pits — among the season's lowest Paddock Club prices."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Hospitality above the pits — among the season's lowest Paddock Club prices."}
       ],
       "sources": [
         "https://gpdestinations.com/tickets-chinese-f1-grand-prix/",
@@ -899,7 +899,7 @@
         {"goal": "firstTimer", "ticket": "Turn 1 North Grandstand", "type": "grandstand", "why": "Sweeping view of the start and Turns 1–3; upper rows are covered."},
         {"goal": "bestView", "ticket": "Turn 18 Grandstand", "type": "grandstand", "why": "Covers Turns 17–19 at the end of the back straight, Miami's main late-braking pass."},
         {"goal": "atmosphere", "ticket": "Beach Grandstands", "type": "grandstand", "why": "Turns 11–12 beside The Beach, with trackside performances all weekend."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Open bar and a terrace above the team garages."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Open bar and a terrace above the team garages."}
       ],
       "sources": [
         "https://f1miamigp.com/tickets/grandstand/",
@@ -915,7 +915,7 @@
         {"goal": "bestView", "ticket": "Grandstand 15", "type": "grandstand", "why": "Tall stand facing the hairpin's entry and exit, a prime overtaking spot."},
         {"goal": "atmosphere", "ticket": "Grandstand 12", "type": "grandstand", "why": "The Senna Corner stands are where the party is, plus the uphill run to Turn 3."},
         {"goal": "family", "ticket": "Grandstand 33 (Family Grandstand)", "type": "grandstand", "why": "Dedicated family stand at Turns 6–7; kids 11 and under get a discount with an adult."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Hospitality above the team garages, with paddock access and the start below."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Hospitality above the team garages, with paddock access and the start below."}
       ],
       "sources": [
         "https://www.canada.gp/en/map-of-the-grandstands-25",
@@ -929,7 +929,7 @@
         {"goal": "budget", "ticket": "Secteur Rocher", "type": "generalAdmission", "why": "Hillside general admission above the final corners, with harbour views."},
         {"goal": "firstTimer", "ticket": "Grandstand K", "type": "grandstand", "why": "Monaco's biggest stand, over the harbour from Tabac to the Piscine, with a big screen."},
         {"goal": "bestView", "ticket": "Grandstand A", "type": "grandstand", "why": "At Sainte-Dévote (Turn 1), home of first-lap late braking. No big screen."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "The ultimate Monaco hospitality, above the pit lane."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "The ultimate Monaco hospitality, above the pit lane."}
       ],
       "sources": [
         "https://www.senategrandprix.com/Grandstand-Guide",
@@ -958,7 +958,7 @@
         {"goal": "bestView", "ticket": "Stowe", "type": "grandstand", "why": "Heavy braking at the end of the Hangar Straight — Silverstone's best overtaking spot."},
         {"goal": "atmosphere", "ticket": "Village", "type": "grandstand", "why": "One of Silverstone's own picks for overtaking and crowd atmosphere."},
         {"goal": "family", "ticket": "Copse", "type": "grandstand", "why": "Covered stand where kids 11 and under get 25% off, with fast cars through Copse."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Suites above the pits with fine dining and pit lane walks."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Suites above the pits with fine dining and pit lane walks."}
       ],
       "sources": [
         "https://www.silverstone.co.uk/news/silverstone-grandstands-faqs",
@@ -974,7 +974,7 @@
         {"goal": "bestView", "ticket": "T3", "type": "grandstand", "why": "Faces the Turn 3 hairpin, the Red Bull Ring's main heavy-braking overtaking spot."},
         {"goal": "atmosphere", "ticket": "Red Bull", "type": "grandstand", "why": "The biggest stand, from Turn 1 up to Turn 3, with a dedicated Verstappen fan section."},
         {"goal": "family", "ticket": "General Admission", "type": "generalAdmission", "why": "Kids 14 and under go free with a ticketed adult if booked ahead; two family-friendly fan zones."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Air-conditioned suite above the pits with a roof terrace over the grid."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Air-conditioned suite above the pits with a roof terrace over the grid."}
       ],
       "sources": [
         "https://www.redbullring.com/en/events-tickets/formula-1/glossary/",
@@ -987,7 +987,7 @@
       "picks": [
         {"goal": "budget", "ticket": "Bronze", "type": "generalAdmission", "why": "Roam the whole Ardennes lap — the grassy bank at Pouhon is the best free spot."},
         {"goal": "firstTimer", "ticket": "Gold 1 Pit", "type": "grandstand", "why": "Covered, facing the pits and grid: the start, the podium and braking into La Source."},
-        {"goal": "bestView", "ticket": "Gold 3 Eau-Rouge", "type": "grandstand", "why": "Top of Raidillon, watching cars flat out through Eau Rouge, F1's most famous corner."},
+        {"goal": "bestView", "ticket": "Gold 3 Eau-Rouge", "type": "grandstand", "why": "Top of Raidillon, watching cars flat out through Eau Rouge, racing's most famous corner."},
         {"goal": "atmosphere", "ticket": "Fanzone Grandstand", "type": "grandstand", "why": "At the foot of Raidillon, right in the hub of fan activities."},
         {"goal": "family", "ticket": "Combes", "type": "grandstand", "why": "The promoter's family pick: reserved seats, with discounted children's tickets."},
         {"goal": "premium", "ticket": "Champions Club Eau-Rouge", "type": "hospitality", "why": "All-inclusive hospitality looking straight onto Eau Rouge and Raidillon."}
@@ -1006,7 +1006,7 @@
         {"goal": "bestView", "ticket": "T1", "type": "grandstand", "why": "Overlooks Turn 1, the Hungaroring's best — almost only — real overtaking spot."},
         {"goal": "atmosphere", "ticket": "Fan Grandstand", "type": "grandstand", "why": "Between Turns 11 and 12, with the fan zone stage right behind it."},
         {"goal": "family", "ticket": "Hungaroring", "type": "grandstand", "why": "The only fully covered stand — shade in Budapest's summer heat, facing the pits and start."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Above the pits with seated dining and daily pit lane walks."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Above the pits with seated dining and daily pit lane walks."}
       ],
       "sources": [
         "https://gpdestinations.com/tickets-hungarian-f1-grand-prix/",
@@ -1021,7 +1021,7 @@
         {"goal": "bestView", "ticket": "Prima Variante Esterna A (8A)", "type": "grandstand", "why": "Closest to the Turn 1 apex — Monza's hardest braking zone and main overtaking spot."},
         {"goal": "atmosphere", "ticket": "Centrale", "type": "grandstand", "why": "The historic stand opposite the grid, packed with tifosi and facing the podium invasion."},
         {"goal": "family", "ticket": "General Admission", "type": "generalAdmission", "why": "Kids 11 and under get into the lawn areas free with an adult."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Hospitality above the pits at the Temple of Speed, with pit lane access."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Hospitality above the pits at the Temple of Speed, with pit lane access."}
       ],
       "sources": [
         "https://www.monzanet.it/en/tickets/",
@@ -1033,8 +1033,8 @@
       "picks": [
         {"goal": "budget", "ticket": "General Admission", "type": "generalAdmission", "why": "Cheapest way in, with standing zones on the main straight, the fast section and the chicane."},
         {"goal": "firstTimer", "ticket": "Gold Grandstand", "type": "grandstand", "why": "On the main straight with the start, pit lane and podium, giant screens and part-covered seats."},
-        {"goal": "bestView", "ticket": "Monumental 12B", "type": "grandstand", "why": "Watch cars on La Monumental, F1's longest and steepest banked corner."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Above the pit garages — the top-tier way to see Madrid's new race."}
+        {"goal": "bestView", "ticket": "Monumental 12B", "type": "grandstand", "why": "Watch cars on La Monumental, the calendar's longest and steepest banked corner."},
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Above the pit garages — the top-tier way to see Madrid's new race."}
       ],
       "sources": [
         "https://www.madring.com/en/tickets",
@@ -1050,7 +1050,7 @@
         {"goal": "bestView", "ticket": "Absheron", "type": "grandstand", "why": "Main stand: Section E faces the Turn 1 braking zone, Section C the start and pits."},
         {"goal": "atmosphere", "ticket": "Icheri Sheher", "type": "grandstand", "why": "Inside the Old City, where cars squeeze past castle walls on a 7.6 m-wide track."},
         {"goal": "family", "ticket": "Marina", "type": "grandstand", "why": "Affordable, with the Fanzone right behind; kids 2–16 get about 30% off."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Above the pits on the start/finish straight, with daily pit lane walks."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Above the pits on the start/finish straight, with daily pit lane walks."}
       ],
       "sources": [
         "https://gpdestinations.com/f1-tickets-azerbaijan-grand-prix-in-baku/",
@@ -1061,7 +1061,7 @@
       "circuitId": "turkey",
       "picks": [
         {"goal": "budget", "ticket": "General Admission", "type": "generalAdmission", "why": "Cheapest way in — Istanbul Park's hilly layout gives decent views from the GA banks."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "F1's top hospitality, with lounges above the team garages on the main straight."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "The top hospitality, with lounges above the team garages on the main straight."}
       ],
       "sources": [
         "https://ticketing.formula1.com/turkiye/"
@@ -1075,7 +1075,7 @@
         {"goal": "bestView", "ticket": "Turn 1 Grandstand", "type": "grandstand", "why": "Cars brake hard from about 290 km/h — and the ticket covers all four zones."},
         {"goal": "atmosphere", "ticket": "Padang Grandstand", "type": "grandstand", "why": "Next to the Padang Stage headline concerts, facing the Turn 10 'Singapore Sling'."},
         {"goal": "family", "ticket": "Stamford Grandstand", "type": "grandstand", "why": "Juniors get up to 50% off 3-day seats, near the Empress Lawn family zone."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Chef-led dining and an open bar above the pit lane, with access to every zone."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Chef-led dining and an open bar above the pit lane, with access to every zone."}
       ],
       "sources": [
         "https://www.singaporegp.sg",
@@ -1088,7 +1088,7 @@
         {"goal": "budget", "ticket": "General Admission (Grounds Pass)", "type": "generalAdmission", "why": "COTA's hills make great GA — the Turn 1 hillside looks down on the braking zone."},
         {"goal": "firstTimer", "ticket": "Turn 15 Grandstand", "type": "grandstand", "why": "Covers the stadium section and back straight; pick an upper row in sections 2–7."},
         {"goal": "bestView", "ticket": "Turn 1 Grandstand", "type": "grandstand", "why": "High above the uphill Turn 1 hairpin — the best seat for the start and first lap."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Two levels of hospitality directly above the pit garages."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Two levels of hospitality directly above the pit garages."}
       ],
       "sources": [
         "https://gpdestinations.com/tickets-us-grand-prix-cota/",
@@ -1102,7 +1102,7 @@
         {"goal": "firstTimer", "ticket": "Grada 15 (Foro Sol Norte)", "type": "grandstand", "why": "In the stadium, facing the podium, with a giant screen and cars coming towards you."},
         {"goal": "bestView", "ticket": "Grada 5 (Zona Azul)", "type": "grandstand", "why": "Wide view of the first three corners, where most passes happen."},
         {"goal": "atmosphere", "ticket": "Grada 14 (Foro Sol Sur)", "type": "grandstand", "why": "The Foro Sol stadium — the loudest crowd on the calendar, with the podium and DJ sets."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Pick the Foro Sol level for the stadium buzz, or above the pits for the grid."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Pick the Foro Sol level for the stadium buzz, or above the pits for the grid."}
       ],
       "sources": [
         "https://www.mexicogp.mx/informacion/accesos/",
@@ -1115,7 +1115,7 @@
         {"goal": "budget", "ticket": "Setor G", "type": "grandstand", "why": "Cheapest sector, on the back-straight overtaking spot and closest to the station."},
         {"goal": "firstTimer", "ticket": "Setor M", "type": "grandstand", "why": "Covered, numbered seats facing the garages, with indoor toilets and a food court."},
         {"goal": "bestView", "ticket": "Setor D", "type": "grandstand", "why": "Covered stand outside the Senna S, where most opening-lap passes happen."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Gourmet hospitality above the pit lane, with driver appearances."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Gourmet hospitality above the pit lane, with driver appearances."}
       ],
       "sources": [
         "https://gpdestinations.com/tickets-brazilian-grand-prix-interlagos/",
@@ -1129,7 +1129,7 @@
         {"goal": "firstTimer", "ticket": "West Harmon Grandstand", "type": "grandstand", "why": "Best-value reserved seat at Turn 17, now linked to the Koval and East Harmon zones."},
         {"goal": "bestView", "ticket": "T-Mobile Zone at Sphere Grandstand", "type": "grandstand", "why": "Faces Turn 5 and the Turns 7–9 chicane, with the Sphere lit up behind."},
         {"goal": "atmosphere", "ticket": "T-Mobile Zone at Sphere GA", "type": "generalAdmission", "why": "The busiest zone, with the T-Mobile Stage and the Sphere as a backdrop."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Suites above the pit building at the start/finish line, all-inclusive."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Suites above the pit building at the start/finish line, all-inclusive."}
       ],
       "sources": [
         "https://www.f1lasvegasgp.com/tickets/general-admission/",
@@ -1143,7 +1143,7 @@
         {"goal": "firstTimer", "ticket": "Main Grandstand", "type": "grandstand", "why": "Numbered seats with some cover, facing the grid, pit lane and podium."},
         {"goal": "bestView", "ticket": "North Grandstand", "type": "grandstand", "why": "Between the grid and Turn 1, opposite the pit exit — great for the start."},
         {"goal": "atmosphere", "ticket": "Lusail Hill GA", "type": "generalAdmission", "why": "Lively standing crowd above Turn 1, next to the Fan Village and post-race concert."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "A balcony above the garages, with gourmet food, an open bar and a track tour."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "A balcony above the garages, with gourmet food, an open bar and a track tour."}
       ],
       "sources": [
         "https://www.lcsc.qa/formula-1r-qatar-airways-qatar-grand-prix-2026",
@@ -1158,7 +1158,7 @@
         {"goal": "bestView", "ticket": "West Grandstand", "type": "grandstand", "why": "Faces the heavy braking zone after the 300 km/h back straight, the main passing spot."},
         {"goal": "atmosphere", "ticket": "Abu Dhabi Hill", "type": "generalAdmission", "why": "A relaxed crowd on the grass, with the Abu Dhabi Hill Oasis fan area nearby."},
         {"goal": "family", "ticket": "Any 4-day ticket", "type": "grandstand", "why": "Kids Go Free: up to four children aged 3–12 get free Friday fan-zone entry."},
-        {"goal": "premium", "ticket": "F1 Paddock Club", "type": "paddockClub", "why": "Above the pit lane, with daily pit lane walks and an all-day open bar."}
+        {"goal": "premium", "ticket": "Paddock Club", "type": "paddockClub", "why": "Above the pit lane, with daily pit lane walks and an all-day open bar."}
       ],
       "sources": [
         "https://www.abudhabigp.com/en/ticket-inclusions",

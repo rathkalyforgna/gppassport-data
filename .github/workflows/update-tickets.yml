@@ -63,6 +63,9 @@ jobs:
             4. Do not change any other race, the guides, season/round/race dates, or the ticket URL.
                Add the page's URL to the entry's "sources" if it isn't there.
             5. Keep the existing formatting style (small objects such as windows and prices on one line).
+            6. Never write "F1", "Formula 1", "Formula One" or other Formula One trademarks in any text field
+               (ticket names, titles, notes, whys), even if the page uses them: write "Paddock Club", not
+               "F1 Paddock Club". URLs and sources stay exactly as published.
 
             Leave the top-level "updated" alone — the workflow stamps the exact time after you finish.
             Then run `python3 scripts/validate.py tickets.json` and fix any problem it reports.

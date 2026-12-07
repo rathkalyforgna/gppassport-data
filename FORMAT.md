@@ -48,4 +48,7 @@ Ticket tiers (`type` in prices and picks): `generalAdmission`, `grandstand`, `ho
 
 - Only publish what an **official** source states (circuit/promoter site, F1's ticket store,
   official press releases). Never guess dates or prices; never use resale prices.
+- Never write "F1", "Formula 1", "Formula One" or other Formula One trademarks in any text field
+  (ticket names, titles, notes, whys): write "Paddock Club", not "F1 Paddock Club", and
+  "the season's", not "F1's". URLs and `sources` stay exactly as published.
 - Check your edit locally with `python3 scripts/validate.py tickets.json`.
