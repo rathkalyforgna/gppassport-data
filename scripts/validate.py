@@ -28,6 +28,11 @@ EVENT_REQUIRED = {
 }
 # A price move bigger than this (either way) needs a human look.
 PRICE_CHANGE_LIMIT = 0.30
+# Text that talks about a deal. The app's Deals card only shows earlyBird /
+# discount windows, so a note mentioning one without a running window hides it.
+DEAL_WORDS = re.compile(r"early[- ]?bird|discount|\d+\s*% off", re.IGNORECASE)
+# …unless it says the deal is over, or talks about past seasons.
+DEAL_OVER_WORDS = re.compile(r"\b(ended|expired|closed|is over|past seasons?|previous(ly)?)\b", re.IGNORECASE)
 
 
 def is_date(value):
@@ -133,6 +138,32 @@ def validate(data):
     return errors
 
 
+def deal_warnings(data, today=None):
+    """Notes that mention a deal while no earlyBird/discount window is running.
+
+    Not an error (the feed still publishes), but a change that adds one goes
+    to review — fans would read about a discount the app doesn't show.
+    """
+    today = today or dt.date.today().isoformat()
+    warnings = []
+    for event in data.get("events") or []:
+        if not isinstance(event, dict) or str(event.get("raceEnd", "")) < today:
+            continue
+        running = any(
+            isinstance(w, dict) and w.get("kind") in ("earlyBird", "discount") and not w.get("soldOut")
+            and (w.get("start") or "") <= today and (w.get("end") or "9999") >= today
+            for w in event.get("windows") or []
+        )
+        if running:
+            continue
+        for field in ("pricesNote", "note"):
+            text = event.get(field)
+            if isinstance(text, str) and DEAL_WORDS.search(text) and not DEAL_OVER_WORDS.search(text):
+                warnings.append(f"{event.get('season')} {event.get('circuitId')}: {field} mentions a deal "
+                                f"but no earlyBird/discount window is running — add the window (or say it ended)")
+    return warnings
+
+
 def valid_money(value):
     return (isinstance(value, dict)
             and isinstance(value.get("amount"), (int, float)) and not isinstance(value.get("amount"), bool)
@@ -208,6 +239,9 @@ def classify(base, new):
             if old.get(field) != cur.get(field):
                 changes.append(("low", f"{label}: {field} updated"))
 
+    for warning in sorted(set(deal_warnings(new)) - set(deal_warnings(base))):
+        changes.append(("high", warning))
+
     if base.get("guides") != new.get("guides"):
         changes.append(("high", "Which Ticket? guides changed"))
     if base.get("version") != new.get("version"):
@@ -244,6 +278,8 @@ def main():
             print(f"  - {error}")
         return 1
     print(f"✅ {args.file} is valid ({len(data['events'])} races, updated {data['updated']})")
+    for warning in deal_warnings(data):
+        print(f"⚠️  {warning}")
 
     if args.base:
         with open(args.base, encoding="utf-8") as handle:

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-05T14:28:23Z",
+  "updated": "2026-12-07T09:10:15Z",
   "events": [
     {
       "season": 2026,
@@ -114,10 +114,11 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-09-20", "end": null},
         {"kind": "earlyBird", "title": "Early bird — up to 20% off 3-day grandstands", "start": "2026-09-20", "end": "2026-10-18"},
+        {"kind": "earlyBird", "title": "Early bird — 15% off 3-day grandstands", "start": null, "end": null},
         {"kind": "waitlist", "title": "General Admission waitlist", "start": null, "end": null}
       ],
       "pricesAsOf": "2026-11-10",
-      "pricesNote": "Full prices. A 15% early-bird discount has been running on top.",
+      "pricesNote": "Full prices, before the 15% early-bird discount on 3-day grandstand tickets.",
       "prices": [
         {"ticket": "Victory Grandstand", "type": "grandstand", "amount": 70, "currency": "BHD", "days": "3-day"},
         {"ticket": "University Grandstand", "type": "grandstand", "amount": 75, "currency": "BHD", "days": "3-day"},
@@ -127,6 +128,7 @@
       ],
       "note": "Season opener and Bahrain's first Sprint weekend. General Admission is waitlist-only for now.",
       "sources": [
+        "https://www.bahraingp.com/blog/events/f1-2027/",
         "https://www.bahraingp.com/blog/news/bic-launches-ticket-sales-for-formula-1-gulf-air-bahrain-grand-prix-2027/",
         "https://www.bahraingp.com/blog/news/early-bird-offer-on-tickets-to-the-formula-1-gulf-air-bahrain-grand-prix-2027-to-end-on-sunday/",
         "https://ticketing.formula1.com/tickets/en/bahrain/general-admission-f1-sakhir-waitlist"
@@ -145,10 +147,11 @@
       "soldOut": false,
       "priceFrom": null,
       "windows": [
-        {"kind": "generalSale", "title": "On sale — Super Early Bird pricing", "start": "2026-08-25", "end": null}
+        {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-08-25", "end": null},
+        {"kind": "discount", "title": "White Friday — 20% off", "start": null, "end": "2026-11-30"}
       ],
       "pricesAsOf": "2026-08-25",
-      "pricesNote": "Super Early Bird launch prices — may rise.",
+      "pricesNote": "Prices from the 15% Super Early Bird launch phase, which has ended — current prices may be higher.",
       "prices": [
         {"ticket": "General Admission", "type": "generalAdmission", "amount": 442, "currency": "SAR", "days": "3-day"},
         {"ticket": "Grandstand Central C", "type": "grandstand", "amount": 850, "currency": "SAR", "days": "3-day"},
@@ -156,7 +159,7 @@
         {"ticket": "Grandstand Main A", "type": "grandstand", "amount": 2448, "currency": "SAR", "days": "3-day"},
         {"ticket": "Hospitality", "type": "hospitality", "amount": 11469, "currency": "SAR", "days": "3-day"}
       ],
-      "note": "Super Early Bird launched with 15% off 3-day tickets (10% off Premium Lounge). No end date has been announced.",
+      "note": "The 15% Super Early Bird launch offer was followed by a 20% White Friday sale, which ended 30 Nov. No discount is running now.",
       "sources": [
         "https://www.spa.gov.sa/en/N2661720",
         "https://www.arabnews.com/motorsport/saudi-arabian-grand-prix-2027-launches-early-bird-tickets-2655828"
@@ -583,10 +586,11 @@
       "priceFrom": null,
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": null, "end": null},
-        {"kind": "earlyBird", "title": "Early bird — 20% off", "start": null, "end": "2026-11-16"}
+        {"kind": "earlyBird", "title": "Early bird — 20% off", "start": null, "end": "2026-11-16"},
+        {"kind": "earlyBird", "title": "Early bird — 15% off", "start": null, "end": "2026-12-07"}
       ],
       "pricesAsOf": "2026-11-10",
-      "pricesNote": "Regular promoter prices incl. VAT, before the 20% early-bird discount (ends 16 Nov). Includes a Thursday pit lane walk.",
+      "pricesNote": "Regular promoter prices incl. VAT, before the 15% early-bird discount (until 7 Dec). An earlier 20% early bird ended 16 Nov. Includes a Thursday pit lane walk.",
       "prices": [
         {"ticket": "Filarmoniya", "type": "grandstand", "amount": 490, "currency": "USD", "days": "4-day"},
         {"ticket": "Khazar", "type": "grandstand", "amount": 510, "currency": "USD", "days": "4-day"},

@@ -66,6 +66,10 @@ jobs:
             6. Never write "F1", "Formula 1", "Formula One" or other Formula One trademarks in any text field
                (ticket names, titles, notes, whys), even if the page uses them: write "Paddock Club", not
                "F1 Paddock Club". URLs and sources stay exactly as published.
+            7. A running discount or early bird must be its own "earlyBird" or "discount" window (title with the
+               offer, e.g. "Early bird — 15% off 3-day grandstands"; end = last day, or null if none is announced) —
+               the app's Deals card only shows windows, never notes. When an offer ends, say so in any note that
+               mentions it ("…ended 16 Nov"). validate.py warns about notes that mention a deal with no running window.
 
             Leave the top-level "updated" alone — the workflow stamps the exact time after you finish.
             Then run `python3 scripts/validate.py tickets.json` and fix any problem it reports.
