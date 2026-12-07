@@ -24,7 +24,7 @@
     "total": 2
   },
   "2027-abu-dhabi": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
@@ -59,7 +59,7 @@
     "total": 3
   },
   "2027-belgium": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
@@ -82,7 +82,7 @@
     "total": 2
   },
   "2027-china": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
@@ -110,14 +110,14 @@
     "total": 1
   },
   "2027-japan": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
     "total": 1
   },
   "2027-las-vegas": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
@@ -131,21 +131,21 @@
     "total": 2
   },
   "2027-mexico": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
     "total": 1
   },
   "2027-miami": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 2,
     "problems": {},
     "speed": "hourly",
     "total": 2
   },
   "2027-monaco": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
@@ -159,14 +159,14 @@
     "total": 1
   },
   "2027-qatar": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
     "total": 1
   },
   "2027-saudi-arabia": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 1,
     "problems": {
       "https://tickets.saudiarabiangp.com/en": "no readable ticket text",
@@ -183,14 +183,14 @@
     "total": 1
   },
   "2027-turkey": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 2,
     "problems": {},
     "speed": "hourly",
     "total": 2
   },
   "2027-united-states": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "ok": 3,
     "problems": {},
     "speed": "hourly",
