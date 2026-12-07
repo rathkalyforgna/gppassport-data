@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-07T09:23:38Z",
+  "updated": "2026-12-07T09:30:57Z",
   "events": [
     {
       "season": 2026,
@@ -406,20 +406,7 @@
         {"kind": "presale", "title": "Silverstone Racing Club & partner presales", "start": "2026-09-16", "end": "2026-09-23"},
         {"kind": "generalSale", "title": "General sale", "start": "2026-09-24", "end": null}
       ],
-      "pricesAsOf": "2026-09-24",
-      "pricesNote": "Launch prices. Dynamic pricing has pushed prices up since. Fees not included.",
-      "prices": [
-        {"ticket": "General Admission", "type": "generalAdmission", "amount": 289, "currency": "GBP", "days": "3-day"},
-        {"ticket": "GA Plus", "type": "generalAdmission", "amount": 399, "currency": "GBP", "days": "3-day"},
-        {"ticket": "Copse", "type": "grandstand", "amount": 499, "currency": "GBP", "days": "3-day"},
-        {"ticket": "Village", "type": "grandstand", "amount": 529, "currency": "GBP", "days": "3-day"},
-        {"ticket": "Stowe", "type": "grandstand", "amount": 569, "currency": "GBP", "days": "3-day"},
-        {"ticket": "Club Corner", "type": "grandstand", "amount": 709, "currency": "GBP", "days": "3-day"},
-        {"ticket": "Hamilton Straight A", "type": "grandstand", "amount": 789, "currency": "GBP", "days": "3-day"},
-        {"ticket": "Club Silverstone", "type": "hospitality", "amount": 809, "currency": "GBP", "days": "3-day"},
-        {"ticket": "T1 VIP Enclosure", "type": "hospitality", "amount": 1359, "currency": "GBP", "days": "3-day"}
-      ],
-      "note": "Dynamic pricing: prices rise as tickets sell. The George Russell Grandstand is sold out. Sprint weekend; gates open Thursday 1 July.",
+      "note": "Dynamic pricing: prices have risen since launch (General Admission launched at £289). The George Russell Grandstand is sold out. Sprint weekend; gates open Thursday 1 July.",
       "sources": [
         "https://www.silverstone.co.uk/events/formula-1-british-grand-prix",
         "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-do-2027-british-grand-prix-tickets-go-on-sale/"
@@ -607,8 +594,8 @@
         {"kind": "earlyBird", "title": "Early bird — 20% off", "start": null, "end": "2026-11-16"},
         {"kind": "earlyBird", "title": "Early bird — 15% off", "start": null, "end": "2026-12-07"}
       ],
-      "pricesAsOf": "2026-11-10",
-      "pricesNote": "Regular promoter prices incl. VAT, before the 15% early-bird discount (until 7 Dec). An earlier 20% early bird ended 16 Nov. Includes a Thursday pit lane walk.",
+      "pricesAsOf": "2026-12-07",
+      "pricesNote": "Regular promoter prices incl. VAT. The 15% early-bird discount is valid until 7 Dec; an earlier 20% offer ended 16 Nov. Includes a pit lane walk.",
       "prices": [
         {"ticket": "Filarmoniya", "type": "grandstand", "amount": 490, "currency": "USD", "days": "4-day"},
         {"ticket": "Khazar", "type": "grandstand", "amount": 510, "currency": "USD", "days": "4-day"},
@@ -1121,7 +1108,7 @@
     {
       "circuitId": "mexico",
       "picks": [
-        {"goal": "budget", "ticket": "Grada 2A (Zona Naranja)", "type": "grandstand", "why": "The cheapest seat at the circuit, overlooking the long main straight."},
+        {"goal": "budget", "ticket": "Grada 6A (Zona Azul)", "type": "grandstand", "why": "The cheapest grandstand still on sale in the current phase."},
         {"goal": "firstTimer", "ticket": "Grada 15 (Foro Sol Norte)", "type": "grandstand", "why": "In the stadium, facing the podium, with a giant screen and cars coming towards you."},
         {"goal": "bestView", "ticket": "Grada 5 (Zona Azul)", "type": "grandstand", "why": "Wide view of the first three corners, where most passes happen."},
         {"goal": "atmosphere", "ticket": "Grada 14 (Foro Sol Sur)", "type": "grandstand", "why": "The Foro Sol stadium — the loudest crowd on the calendar, with the podium and DJ sets."},
