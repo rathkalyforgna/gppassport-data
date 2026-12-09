@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-07T09:30:57Z",
+  "updated": "2026-12-09T02:43:40Z",
   "events": [
     {
       "season": 2026,
@@ -662,7 +662,7 @@
         {"ticket": "Super Pit Grandstand", "type": "grandstand", "amount": 2608, "currency": "SGD", "days": "3-day"},
         {"ticket": "Lounge Plus", "type": "hospitality", "amount": 6527, "currency": "SGD", "days": "3-day"}
       ],
-      "note": "Paddock Club, Sky Suite and Raffles grandstand are sold out. Pit, Turn 1, Turn 2, Marina Bay, Pit Exit, Republic, Connaught, Padang and Stamford grandstands are currently sold out ('Notify Me' if seats return). 'From' price is a Zone 4 Walkabout 3-day pass.",
+      "note": "Paddock Club, Sky Suite and Raffles grandstand are sold out. Pit, Turn 1, Turn 2, Marina Bay, Pit Exit, Republic, Connaught, Padang, Empress and Stamford grandstands are currently sold out ('Notify Me' if seats return). 'From' price is a Zone 4 Walkabout 3-day pass.",
       "sources": [
         "https://singaporegp.sg/en/tickets/"
       ]
