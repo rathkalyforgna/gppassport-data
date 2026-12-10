@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-09T02:43:40Z",
+  "updated": "2026-12-10T06:56:15Z",
   "events": [
     {
       "season": 2026,
@@ -491,20 +491,20 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-07-27", "end": null}
       ],
-      "pricesAsOf": "2026-12-07",
+      "pricesAsOf": "2026-12-10",
       "pricesNote": "Official ticket shop prices. Several grandstands have already sold out.",
       "prices": [
         {"ticket": "General Admission", "type": "generalAdmission", "amount": 170, "currency": "EUR", "days": "3-day"},
         {"ticket": "Fan Grandstand", "type": "grandstand", "amount": 270, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Apex 1", "type": "grandstand", "amount": 300, "currency": "EUR", "days": "3-day", "soldOut": true},
-        {"ticket": "Chicane 3", "type": "grandstand", "amount": 310, "currency": "EUR", "days": "3-day"},
+        {"ticket": "Chicane 3", "type": "grandstand", "amount": 310, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Apex 2", "type": "grandstand", "amount": 340, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "T1", "type": "grandstand", "amount": 500, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Hungaroring", "type": "grandstand", "amount": 650, "currency": "EUR", "days": "3-day"},
         {"ticket": "Hungaroring Platinum", "type": "grandstand", "amount": 740, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Fan Lounge", "type": "hospitality", "amount": 1950, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "Many grandstands are already sold out, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit and most Grid and Chicane sections.",
+      "note": "Many grandstands are already sold out, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit, Grid 1–2 and all Chicane 3-day tickets.",
       "sources": [
         "https://www.gpticketshop.hu/Formula_1_HungarianGP/Formula_1.html"
       ]
