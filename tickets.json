@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-13T14:34:21Z",
+  "updated": "2026-12-15T02:05:12Z",
   "events": [
     {
       "season": 2026,
@@ -269,7 +269,7 @@
         {"kind": "presale", "title": "Amex presale: 1-day grandstand tickets", "start": null, "end": null}
       ],
       "pricesAsOf": "2026-12-07",
-      "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet.",
+      "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet. The official site also lists hospitality from $1,500 and suites from $67,000 without naming the products.",
       "prices": [
         {"ticket": "Team Grandstands", "type": "grandstand", "amount": 685, "currency": "USD", "days": "3-day"},
         {"ticket": "Beach Grandstands", "type": "grandstand", "amount": 695, "currency": "USD", "days": "3-day"},
