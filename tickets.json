@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-15T02:05:12Z",
+  "updated": "2026-12-17T08:34:52Z",
   "events": [
     {
       "season": 2026,
@@ -592,10 +592,11 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": null, "end": null},
         {"kind": "earlyBird", "title": "Early bird — 20% off", "start": null, "end": "2026-11-16"},
-        {"kind": "earlyBird", "title": "Early bird — 15% off", "start": null, "end": "2026-12-07"}
+        {"kind": "earlyBird", "title": "Early bird — 15% off", "start": null, "end": "2026-12-07"},
+        {"kind": "discount", "title": "Limited time — 10% off grandstands", "start": null, "end": null}
       ],
-      "pricesAsOf": "2026-12-07",
-      "pricesNote": "Regular promoter prices incl. VAT. The 15% early-bird discount is valid until 7 Dec; an earlier 20% offer ended 16 Nov. Includes a pit lane walk.",
+      "pricesAsOf": "2026-12-17",
+      "pricesNote": "Regular promoter prices incl. VAT. A limited-time 10% discount is running (no end date announced); the 15% early bird ended 7 Dec and an earlier 20% offer ended 16 Nov. Includes a pit lane walk.",
       "prices": [
         {"ticket": "Filarmoniya", "type": "grandstand", "amount": 490, "currency": "USD", "days": "4-day"},
         {"ticket": "Khazar", "type": "grandstand", "amount": 510, "currency": "USD", "days": "4-day"},
@@ -603,7 +604,8 @@
         {"ticket": "Icheri Sheher", "type": "grandstand", "amount": 760, "currency": "USD", "days": "4-day"},
         {"ticket": "Azneft", "type": "grandstand", "amount": 810, "currency": "USD", "days": "4-day"},
         {"ticket": "Champions", "type": "grandstand", "amount": 980, "currency": "USD", "days": "4-day"},
-        {"ticket": "Absheron", "type": "grandstand", "amount": 1270, "currency": "USD", "days": "4-day"}
+        {"ticket": "Absheron", "type": "grandstand", "amount": 1270, "currency": "USD", "days": "4-day"},
+        {"ticket": "Absheron C (Upper/Lower)", "type": "grandstand", "amount": 1350, "currency": "USD", "days": "4-day"}
       ],
       "note": null,
       "sources": [
