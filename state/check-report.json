@@ -32,11 +32,8 @@
   },
   "2027-australia": {
     "checked": "2026-12-18",
-    "ok": 0,
-    "problems": {
-      "https://www.grandprix.com.au": "error: 401",
-      "https://www.grandprix.com.au/en/tickets/faqs": "error: 401"
-    },
+    "ok": 2,
+    "problems": {},
     "speed": "6-hourly",
     "total": 2
   },
