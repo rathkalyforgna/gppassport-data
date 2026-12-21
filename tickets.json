@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-17T08:34:52Z",
+  "updated": "2026-12-21T20:18:53Z",
   "events": [
     {
       "season": 2026,
@@ -595,12 +595,15 @@
         {"kind": "earlyBird", "title": "Early bird — 15% off", "start": null, "end": "2026-12-07"},
         {"kind": "discount", "title": "Limited time — 10% off grandstands", "start": null, "end": null}
       ],
-      "pricesAsOf": "2026-12-17",
+      "pricesAsOf": "2026-12-21",
       "pricesNote": "Regular promoter prices incl. VAT. A limited-time 10% discount is running (no end date announced); the 15% early bird ended 7 Dec and an earlier 20% offer ended 16 Nov. Includes a pit lane walk.",
       "prices": [
-        {"ticket": "Filarmoniya", "type": "grandstand", "amount": 490, "currency": "USD", "days": "4-day"},
         {"ticket": "Khazar", "type": "grandstand", "amount": 510, "currency": "USD", "days": "4-day"},
+        {"ticket": "Bulvar", "type": "grandstand", "amount": 510, "currency": "USD", "days": "4-day"},
+        {"ticket": "Giz Galasi", "type": "grandstand", "amount": 510, "currency": "USD", "days": "4-day"},
         {"ticket": "City", "type": "grandstand", "amount": 650, "currency": "USD", "days": "4-day"},
+        {"ticket": "Mugham", "type": "grandstand", "amount": 740, "currency": "USD", "days": "4-day"},
+        {"ticket": "Sahil", "type": "grandstand", "amount": 740, "currency": "USD", "days": "4-day"},
         {"ticket": "Icheri Sheher", "type": "grandstand", "amount": 760, "currency": "USD", "days": "4-day"},
         {"ticket": "Azneft", "type": "grandstand", "amount": 810, "currency": "USD", "days": "4-day"},
         {"ticket": "Champions", "type": "grandstand", "amount": 980, "currency": "USD", "days": "4-day"},
