@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-17T08:34:52Z",
+  "updated": "2026-12-22T02:44:10Z",
   "events": [
     {
       "season": 2026,
@@ -268,9 +268,10 @@
         {"kind": "generalSale", "title": "Grandstands, hospitality & Paddock Club", "start": "2026-09-24", "end": null},
         {"kind": "presale", "title": "Amex presale: 1-day grandstand tickets", "start": null, "end": null}
       ],
-      "pricesAsOf": "2026-12-07",
-      "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet. The official site also lists hospitality from $1,500 and suites from $67,000 without naming the products.",
+      "pricesAsOf": "2026-12-22",
+      "pricesNote": "Official starting prices; they rise with demand. Fees not included. Campus Pass price not set yet. The headline price is for 3-day grandstands; 1-day grandstand tickets start at $75. The official site also lists hospitality from $1,500 and suites from $67,000 without naming the products.",
       "prices": [
+        {"ticket": "1-Day Grandstand", "type": "grandstand", "amount": 75, "currency": "USD", "days": "1-day"},
         {"ticket": "Team Grandstands", "type": "grandstand", "amount": 685, "currency": "USD", "days": "3-day"},
         {"ticket": "Beach Grandstands", "type": "grandstand", "amount": 695, "currency": "USD", "days": "3-day"},
         {"ticket": "Marina Grandstands", "type": "grandstand", "amount": 730, "currency": "USD", "days": "3-day"},
