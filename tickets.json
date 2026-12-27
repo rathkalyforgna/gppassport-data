@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-26T02:25:09Z",
+  "updated": "2026-12-27T00:55:07Z",
   "events": [
     {
       "season": 2026,
@@ -506,7 +506,7 @@
         {"ticket": "Hungaroring Platinum", "type": "grandstand", "amount": 740, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Fan Lounge", "type": "hospitality", "amount": 1950, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "General Admission (3-day and Sunday) is sold out, as are many grandstands, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit, Grid 1–2 and all Chicane 3-day tickets. Friday and Saturday grandstand tickets are still available.",
+      "note": "General Admission (3-day and Sunday) is sold out, as are many grandstands, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit, Grid 1–2 and all Chicane 3-day tickets. Friday and Saturday grandstand tickets are still available, except Platinum Friday.",
       "sources": [
         "https://www.gpticketshop.hu/Formula_1_HungarianGP/Formula_1.html"
       ]
