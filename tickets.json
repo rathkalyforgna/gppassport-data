@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-27T00:55:07Z",
+  "updated": "2026-12-29T12:45:17Z",
   "events": [
     {
       "season": 2026,
@@ -492,10 +492,10 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-07-27", "end": null}
       ],
-      "pricesAsOf": "2026-12-24",
-      "pricesNote": "Official ticket shop prices. General Admission and several grandstands have already sold out.",
+      "pricesAsOf": "2026-12-29",
+      "pricesNote": "Official ticket shop prices. Several grandstands have already sold out for the weekend.",
       "prices": [
-        {"ticket": "General Admission", "type": "generalAdmission", "amount": 170, "currency": "EUR", "days": "3-day", "soldOut": true},
+        {"ticket": "General Admission", "type": "generalAdmission", "amount": 170, "currency": "EUR", "days": "3-day"},
         {"ticket": "Fan Grandstand", "type": "grandstand", "amount": 270, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Apex 1", "type": "grandstand", "amount": 300, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Chicane 3", "type": "grandstand", "amount": 310, "currency": "EUR", "days": "3-day", "soldOut": true},
@@ -506,7 +506,7 @@
         {"ticket": "Hungaroring Platinum", "type": "grandstand", "amount": 740, "currency": "EUR", "days": "3-day", "soldOut": true},
         {"ticket": "Fan Lounge", "type": "hospitality", "amount": 1950, "currency": "EUR", "days": "3-day"}
       ],
-      "note": "General Admission (3-day and Sunday) is sold out, as are many grandstands, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit, Grid 1–2 and all Chicane 3-day tickets. Friday and Saturday grandstand tickets are still available, except Platinum Friday.",
+      "note": "General Admission (3-day and Sunday) is on sale again. Many grandstands are sold out for the weekend, including Platinum, T1, Apex, Fan, Grand Prix, Pit Exit, Grid 1–2 and all Chicane 3-day tickets; Fan Lounge and Hungaroring 3-day tickets are down to the last few. Friday and Saturday grandstand tickets are still available, except Platinum Friday.",
       "sources": [
         "https://www.gpticketshop.hu/Formula_1_HungarianGP/Formula_1.html"
       ]
