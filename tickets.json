@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updated": "2026-12-29T12:45:17Z",
+  "updated": "2026-12-30T01:55:26Z",
   "events": [
     {
       "season": 2026,
@@ -114,10 +114,10 @@
       "windows": [
         {"kind": "generalSale", "title": "2027 tickets on sale", "start": "2026-09-20", "end": null},
         {"kind": "earlyBird", "title": "Early bird — up to 20% off 3-day grandstands", "start": "2026-09-20", "end": "2026-10-18"},
-        {"kind": "earlyBird", "title": "Early bird — 15% off 3-day grandstands", "start": null, "end": null}
+        {"kind": "earlyBird", "title": "Early bird — 10% off 3-day grandstands", "start": null, "end": null}
       ],
       "pricesAsOf": "2026-11-10",
-      "pricesNote": "Full prices, before the 15% early-bird discount on 3-day grandstand tickets.",
+      "pricesNote": "Full prices, before the 10% early-bird discount on 3-day grandstand tickets.",
       "prices": [
         {"ticket": "Victory Grandstand", "type": "grandstand", "amount": 70, "currency": "BHD", "days": "3-day"},
         {"ticket": "University Grandstand", "type": "grandstand", "amount": 75, "currency": "BHD", "days": "3-day"},
