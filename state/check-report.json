@@ -52,7 +52,7 @@
     "total": 1
   },
   "2027-bahrain": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "ok": 3,
     "problems": {},
     "speed": "6-hourly",
@@ -117,10 +117,10 @@
     "total": 1
   },
   "2027-las-vegas": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "ok": 1,
     "problems": {},
-    "speed": "hourly",
+    "speed": "6-hourly",
     "total": 1
   },
   "2027-madrid": {
