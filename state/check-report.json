@@ -45,7 +45,7 @@
     "total": 2
   },
   "2027-azerbaijan": {
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
@@ -75,17 +75,17 @@
     "total": 2
   },
   "2027-canada": {
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "ok": 2,
     "problems": {},
     "speed": "6-hourly",
     "total": 2
   },
   "2027-china": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "ok": 1,
     "problems": {},
-    "speed": "hourly",
+    "speed": "6-hourly",
     "total": 1
   },
   "2027-great-britain": {
@@ -110,7 +110,7 @@
     "total": 1
   },
   "2027-japan": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
@@ -138,7 +138,7 @@
     "total": 1
   },
   "2027-miami": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "ok": 2,
     "problems": {},
     "speed": "hourly",
@@ -159,10 +159,10 @@
     "total": 1
   },
   "2027-qatar": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "ok": 1,
     "problems": {},
-    "speed": "hourly",
+    "speed": "6-hourly",
     "total": 1
   },
   "2027-saudi-arabia": {
@@ -176,7 +176,7 @@
     "total": 3
   },
   "2027-singapore": {
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
@@ -190,7 +190,7 @@
     "total": 2
   },
   "2027-united-states": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "ok": 3,
     "problems": {},
     "speed": "hourly",
