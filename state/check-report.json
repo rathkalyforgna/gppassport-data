@@ -52,7 +52,7 @@
     "total": 1
   },
   "2027-bahrain": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "ok": 3,
     "problems": {},
     "speed": "6-hourly",
@@ -110,14 +110,14 @@
     "total": 1
   },
   "2027-japan": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "ok": 1,
     "problems": {},
     "speed": "hourly",
     "total": 1
   },
   "2027-las-vegas": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "ok": 1,
     "problems": {},
     "speed": "6-hourly",
@@ -138,7 +138,7 @@
     "total": 1
   },
   "2027-miami": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "ok": 2,
     "problems": {},
     "speed": "hourly",
@@ -190,7 +190,7 @@
     "total": 2
   },
   "2027-united-states": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "ok": 3,
     "problems": {},
     "speed": "hourly",
